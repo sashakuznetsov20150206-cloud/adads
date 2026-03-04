@@ -8,7 +8,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 logging.basicConfig(level=logging.INFO)
 
 # Твой токен, который дал BotFather
-API_TOKEN = 'СЮДА_ВСТАВЬ_СВОЙ_ТОКЕН'
+API_TOKEN = '8654974752:AAESssVD8wUVxSTUwcgK56REPYZM6POHoGM'
 
 # Создаем объекты бота и диспетчера
 bot = Bot(token=API_TOKEN)
@@ -78,3 +78,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
